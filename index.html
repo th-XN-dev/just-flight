@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>JUST FLIGHT</title>
+<meta name="claude:search" content="Download page of JUST FLIGHT, a 3D jet aerobatics and air combat game for macOS and Windows, in Uzbek and English. Visitors change the time of day over a floating city, look through eight aircraft and four maps, read the controls and download the game.">
+<meta name="description" content="JUST FLIGHT: reaktiv samolyotda pilotaj va havo jangi o‘yini. 8 samolyot, 4 xarita, macOS va Windows uchun bepul.">
+<meta name="author" content="project.xn">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090D13">
+<meta property="og:title" content="JUST FLIGHT">
+<meta property="og:description" content="Osmon seniki. Reaktiv samolyotda pilotaj va havo jangi.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#yuklash" data-en="Skip to download">Yuklashga o‘tish</a>
+
+<header class="hero" id="bosh">
+  <div class="sky" id="sky" aria-hidden="true"></div>
+  <nav>
+    <a class="home" href="#bosh" aria-label="JUST FLIGHT"><img src="img/icon-192.png" width="40" height="40" alt=""></a>
+    <div class="links">
+      <a href="#samolyotlar" data-en="Aircraft">Samolyotlar</a>
+      <a href="#xaritalar" data-en="Maps">Xaritalar</a>
+      <a href="#jang" data-en="Battles">Jang</a>
+      <a href="#boshqaruv" data-en="Controls">Boshqaruv</a>
+    </div>
+    <button id="lang" type="button" lang="en">English</button>
+  </nav>
+  <div class="title">
+    <h1><img src="img/logo.svg" width="432" height="180" alt="JUST FLIGHT"></h1>
+    <p class="line" data-en="The sky is yours.">Osmon seniki.</p>
+    <p data-en="Aerobatics, air combat and free flight in a jet. Take off, loop, land.">Reaktiv samolyotda pilotaj, havo jangi va erkin parvoz. Uchib chiqing, sirtmoq yasang, qo‘ning.</p>
+    <a class="get" id="main-get" href="#yuklash"><b data-en="Download the game">O‘yinni yuklash</b><span id="main-note" data-en="macOS and Windows, free">macOS va Windows, bepul</span></a>
+  </div>
+  <div class="clock">
+    <output id="time" for="hour">13:00</output>
+    <label for="hour" data-en="Time of day">Kun vaqti</label>
+    <input id="hour" type="range" min="6.2" max="21.5" step="0.05" value="13">
+  </div>
+</header>
+
+<main>
+<section class="fleet" id="samolyotlar">
+  <div class="stage" id="stage"></div>
+  <div class="card" aria-live="polite">
+    <h2 id="jet-name">Lynx</h2>
+    <p class="role" id="jet-role"></p>
+    <p id="jet-text"></p>
+    <dl id="jet-figures"></dl>
+    <p class="gate" id="jet-gate"></p>
+  </div>
+  <div class="picker" id="picker" role="radiogroup" aria-label="Samolyot" data-en-label="Aircraft"></div>
+</section>
+
+<section class="paint">
+  <p data-en="All eight aircraft are invented for the game. In the hangar you choose paint, camouflage, callsign and weapons. The blue one wears the “Registan” pattern, drawn after the tilework of Samarkand.">Sakkizta samolyotning hammasi o‘yin uchun o‘ylab topilgan. Angarda bo‘yoq, kamuflyaj, chaqiruv nomi va qurolni o‘zingiz tanlaysiz. Ko‘k samolyotdagi naqsh “Registon” deb ataladi: u Samarqand koshinlaridan ilhomlangan.</p>
+  <img src="img/game-hangar.webp" width="1624" height="794" loading="lazy" alt="O‘yindagi angar: samolyot belgilari va rangini tanlash oynasi" data-en-alt="The hangar in the game: choosing marks and colours of the aircraft">
+</section>
+
+<section class="maps" id="xaritalar">
+  <h2 data-en="Four places to fly">Uchish uchun to‘rt joy</h2>
+  <figure class="a"><img src="img/map-dubai.webp" width="1600" height="900" loading="lazy" alt="Dengiz ustidagi uchar shahar va katta halqa" data-en-alt="Floating city over the sea with a great ring">
+    <figcaption><h3 data-en="Dubai Air City 2090">Dubay havo shahri 2090</h3><p data-en="A floating city in four layers above today’s Dubai. The city is fiction, not a real project.">Hozirgi Dubay ustida to‘rt qavatli uchar shahar. Shahar o‘ylab topilgan, haqiqiy loyiha emas.</p></figcaption></figure>
+  <figure class="b"><img src="img/map-tokyo.webp" width="1600" height="900" loading="lazy" alt="Tokio ko‘rfazi va Rainbow ko‘prigi" data-en-alt="Tokyo Bay and the Rainbow Bridge">
+    <figcaption><h3 data-en="Tokyo">Tokio</h3><p data-en="A million buildings from open city data, the bay, trains and ships.">Ochiq shahar ma’lumotlaridan olingan bir million bino, ko‘rfaz, poyezdlar va kemalar.</p></figcaption></figure>
+  <figure class="c"><img src="img/map-termez.webp" width="1600" height="900" loading="lazy" alt="Termiz shahri havodan" data-en-alt="Termez from the air">
+    <figcaption><h3 data-en="Termez">Termiz</h3><p data-en="Streets, the Amu Darya and the airport from map data. Most building heights are approximate.">Ko‘chalar, Amudaryo va aeroport xarita ma’lumotlari asosida. Ko‘p binolarning balandligi taxminiy.</p></figcaption></figure>
+  <figure class="d"><img src="img/map-island.webp" width="1600" height="900" loading="lazy" alt="Tog‘li orol ustida forsajda uchayotgan samolyot" data-en-alt="Aircraft in afterburner over a mountain island">
+    <figcaption><h3 data-en="Island">Orol</h3><p data-en="Mountains, coast and an empty sky. The best place for the first loop.">Tog‘lar, qirg‘oq va bo‘sh osmon. Birinchi sirtmoq uchun eng yaxshi joy.</p></figcaption></figure>
+</section>
+
+<section class="battle" id="jang">
+  <img src="img/game-battle.webp" width="1624" height="794" loading="lazy" alt="Havo jangi: nishon qulflangan, raketa uchirilgan" data-en-alt="Air battle: target locked, missile away">
+  <div>
+    <h2 data-en="11 battles, 24 challenges">11 ta jang, 24 ta sinov</h2>
+    <p data-en="Start one against one, then hold out against wave after wave. The aces dodge missiles and forgive nothing.">Yakkama-yakka jangdan boshlang, keyin to‘lqin ketidan to‘lqinga dosh bering. Aslar raketadan qochadi va xatoni kechirmaydi.</p>
+    <p data-en="In peace time the judges look at rolls, loops and spirals: clean flying earns bronze, silver or gold.">Tinch osmonda esa bochka, sirtmoq va spiral baholanadi: toza bajarilgan figura bronza, kumush yoki oltin beradi.</p>
+    <p data-en="Weather changes on its own: rain, storm, fog, dust and snow all change what you see and how the aircraft shakes.">Ob-havo o‘zi o‘zgaradi: yomg‘ir, momaqaldiroq, tuman, chang va qor ko‘rinishni ham, samolyot silkinishini ham o‘zgartiradi.</p>
+  </div>
+</section>
+
+<section class="keys" id="boshqaruv">
+  <div>
+    <h2 data-en="Controls">Boshqaruv</h2>
+    <p data-en="Keyboard and mouse. A gamepad is supported too. Keyboard keys can be changed in the settings.">Klaviatura va sichqoncha. Geympad ham ishlaydi. Klaviatura tugmalarini sozlamalarda o‘zgartirish mumkin.</p>
+  </div>
+  <dl id="keys"></dl>
+</section>
+
+<section class="download" id="yuklash">
+  <h2 data-en="Download JUST FLIGHT">JUST FLIGHT’ni yuklash</h2>
+  <p class="lead"><span data-en="Version">Versiya</span> <span id="version"></span>. <span data-en="Free, no account, no internet needed while playing.">Bepul, ro‘yxatdan o‘tish shart emas, o‘ynash uchun internet kerak emas.</span></p>
+  <div class="two">
+    <article id="mac">
+      <h3>macOS</h3>
+      <a class="get" data-file="mac" href="#"><b data-en="Download for macOS">macOS uchun yuklash</b><span></span></a>
+      <p class="need" data-en="macOS 12 or later, Apple or Intel processor. Tested on a MacBook Air with M3 and 16 GB of memory.">macOS 12 yoki undan yangi, Apple yoki Intel protsessor. M3 protsessorli, 16 GB xotirali MacBook Air’da sinalgan.</p>
+      <ol>
+        <li data-en="Open the file and drag JUST FLIGHT to Applications.">Faylni oching va JUST FLIGHT’ni Applications papkasiga torting.</li>
+        <li data-en="Open the game. macOS will stop it, because the game is not registered with Apple.">O‘yinni oching. Dastur Apple’da ro‘yxatdan o‘tmagani uchun macOS uni to‘xtatadi.</li>
+        <li data-en="Go to System Settings, Privacy &amp; Security, and press “Open Anyway”. This is needed only once.">System Settings, Privacy &amp; Security bo‘limida “Open Anyway” tugmasini bosing. Bu faqat bir marta kerak.</li>
+      </ol>
+      <details><summary data-en="Checksum (SHA-256)">Nazorat yig‘indisi (SHA-256)</summary><code data-sum="mac"></code></details>
+    </article>
+    <article id="win">
+      <h3>Windows</h3>
+      <a class="get" data-file="win" href="#"><b data-en="Download for Windows">Windows uchun yuklash</b><span></span></a>
+      <p class="need" data-en="Trial version: Windows 10 or 11, 64-bit. It has not been tried on a Windows computer yet, so problems are possible.">Sinov versiyasi: Windows 10 yoki 11, 64-bit. Windows kompyuterida hali sinab ko‘rilmagan, muammo chiqishi mumkin.</p>
+      <ol>
+        <li data-en="Extract the whole ZIP file to a folder.">ZIP faylni to‘liq papkaga chiqaring.</li>
+        <li data-en="Open JUST FLIGHT.exe.">JUST FLIGHT.exe faylini oching.</li>
+        <li data-en="If SmartScreen appears, press “More info”, then “Run anyway”.">SmartScreen chiqsa, “More info”, keyin “Run anyway” tugmasini bosing.</li>
+      </ol>
+      <details><summary data-en="Checksum (SHA-256)">Nazorat yig‘indisi (SHA-256)</summary><code data-sum="win"></code></details>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="img/logo.svg" width="216" height="90" alt="JUST FLIGHT" loading="lazy">
+  <p class="maker">project.xn</p>
+  <details>
+    <summary data-en="Map data and licences">Xarita ma’lumotlari va litsenziyalar</summary>
+    <p data-en="Termez: roads, water and buildings © OpenStreetMap contributors (ODbL). Terrain: Copernicus DEM, © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided by the European Union and ESA.">Termiz: yo‘llar, suv va binolar © OpenStreetMap mualliflari (ODbL). Relyef: Copernicus DEM, © DLR e.V. 2010-2014 va © Airbus Defence and Space GmbH 2014-2018, Yevropa Ittifoqi va ESA tomonidan taqdim etilgan.</p>
+    <p data-en="Tokyo: buildings from the 3D city model (Project PLATEAU), Ministry of Land, Infrastructure, Transport and Tourism of Japan, processed. Roads, railways and water © OpenStreetMap contributors (ODbL). Shapes of landmarks are simplified.">Tokio: binolar 3D city model (Project PLATEAU), Yaponiya yer, infratuzilma, transport va turizm vazirligi (MLIT), qayta ishlangan. Yo‘llar, temir yo‘llar va suv © OpenStreetMap mualliflari (ODbL). Diqqatga sazovor joylarning shakli soddalashtirilgan.</p>
+    <p data-en="Dubai: footprints, roads and water © OpenStreetMap contributors (ODbL). Most heights are approximate. Tokyo and Dubai: contains modified Copernicus Sentinel data 2025, © ESA WorldCover 2021 (CC BY 4.0), Terrain Tiles.">Dubay: binolar konturi, yo‘llar va suv © OpenStreetMap mualliflari (ODbL). Ko‘p balandliklar taxminiy. Tokio va Dubay: o‘zgartirilgan Copernicus Sentinel 2025 ma’lumoti, © ESA WorldCover 2021 (CC BY 4.0), Terrain Tiles.</p>
+    <p data-en="Typeface: B612, drawn for cockpit displays, SIL Open Font License 1.1. Pictures on this page were taken in the game.">Shrift: uchuvchi kabinasi ekranlari uchun chizilgan B612, SIL Open Font License 1.1. Sahifadagi suratlar o‘yinning o‘zida olingan.</p>
+  </details>
+</footer>
+<script src="downloads.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
