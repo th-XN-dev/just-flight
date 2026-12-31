@@ -2,6 +2,8 @@
 
 ![JUST FLIGHT](img/og.jpg)
 
+Sayt / Site: https://justflight.vercel.app
+
 Reaktiv samolyotda pilotaj va havo jangi o‘yini: 8 samolyot, 4 xarita, macOS va Windows uchun bepul.
 O‘yin fayllari [Releases](https://github.com/th-XN-dev/just-flight/releases/latest) bo‘limida. Bu repozitoriyda yuklash saytining fayllari turadi.
 
